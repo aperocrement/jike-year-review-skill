@@ -1,0 +1,33 @@
+{
+  "year": 2026,
+  "brand_title": "即刻 2026 BEST NINE",
+  "handle": "@YourHandle",
+  "profile_url": "https://m.okjike.com/users/YOUR_JIKE_USERNAME",
+  "avatar_path": "./data/avatar.jpg",
+  "cards": [
+    {
+      "filename": "01_cover.png",
+      "mode": "dark",
+      "background": "#171B2C",
+      "kicker": "2026 年度小事",
+      "title": "2026，被这些小事哄开心过",
+      "body": "今年在即刻发了 68 条动态，其中 42 条都在发照片。话不多，但喜欢的东西一直都在。",
+      "foot_meta": "2026.01 – 12",
+      "qr_url": "https://m.okjike.com/users/YOUR_JIKE_USERNAME",
+      "qr_label": "扫码看<br>即刻主页",
+      "bottom_white": true
+    },
+    {
+      "filename": "02_rhythm.png",
+      "mode": "light",
+      "background": "#FAF4EC",
+      "kicker": "这一年的发帖节奏",
+      "title": "前半年挺安静，秋天开始话多了起来",
+      "body": "有几个月一条没发，结果 10 月一口气发了 16 条。忙完那阵之后，又把周末和爱好捡回来了。",
+      "foot_meta": "68 条动态",
+      "qr_url": "https://m.okjike.com/users/YOUR_JIKE_USERNAME",
+      "qr_label": "扫码看<br>即刻主页",
+      "bottom_white": false
+    }
+  ]
+}
